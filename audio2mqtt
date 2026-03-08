@@ -1,0 +1,11 @@
+PYTHONUNBUFFERED=1
+MQTT_BROKER=mqtt.local
+MQTT_PORT=1883
+MQTT_TOPIC=stack-chan/m5stack-atom-s3r-be2368/command
+MQTT_DATA='{"type":"start"}'
+IP_MIC_HOST=ipmic.local
+IP_MIC_PORT=18511
+IP_MIC_SAMPLE_RATE=16000
+DETECT_FILE=yamnet.tflite
+DETECT_LEVEL=0.5
+DETECT_INTERVAL=1.0

@@ -1,0 +1,16 @@
+[Unit]
+Description=Detect human face from IP camera and notify mqtt broker
+After=syslog.target network-online.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/audio2mqtt
+EnvironmentFile=/etc/default/audio2mqtt
+ExecStart=/home/pi/audio2mqtt/.venv/bin/python -u main.py
+Restart=always
+RestartSec=10
+KillMode=process
+
+[Install]
+WantedBy=multi-user.target
